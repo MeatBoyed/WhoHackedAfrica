@@ -11,7 +11,7 @@ use App\VictimModel;
 
 class APIService
 {
-    private $baseUrl = "http://localhost:8005/api/v1/attacks";
+    private $baseUrl = "http://localhost:8001/api/v1/attacks";
 
     public function getAttacks(string $countryCode): array
     {
